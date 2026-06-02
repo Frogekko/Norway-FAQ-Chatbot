@@ -1,6 +1,6 @@
 # Norway FAQ Chatbot ("Mímir")
 
-This repository contains "Mímir," a fully functional, AI-powered chatbot designed to answer frequently asked questions about Norway. Named after the wise figure from Norse mythology, this chatbot provides instant information and can respond with generated audio.
+This repository contains "Mímir," a fully functional, a simple AI-powered chatbot designed to answer frequently asked questions about Norway. Named after the wise figure from Norse mythology, this chatbot provides instant information and can respond with generated audio.
 
 The project was built from scratch using PyTorch and NLTK, demonstrating a complete pipeline from text processing and model training to a functional web interface with text-to-speech capabilities.
 
@@ -13,7 +13,7 @@ The project was built from scratch using PyTorch and NLTK, demonstrating a compl
 
 ---
 
-## ✨ Key Features & Topics
+## Key Features & Topics
 
 Mímir is trained to handle conversations on a diverse set of topics related to Norway, including:
 
@@ -31,7 +31,7 @@ The model was trained for 1000 epochs, with performance metrics like loss and ac
 
 ---
 
-## 🤖 How it Works & Tech Stack
+## How it Works & Tech Stack
 
 The chatbot's intelligence is powered by a custom-built neural network and a classic Natural Language Processing (NLP) pipeline.
 
@@ -50,7 +50,7 @@ The core of the chatbot is a feed-forward neural network built with PyTorch. It 
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 There are two ways to set up the project. The Conda method is recommended for perfect reproducibility.
 
@@ -94,7 +94,7 @@ After running, navigate to `http://127.0.0.1:5000` in your web browser.
 
 ---
 
-## 👥 Contributors
+## Contributors
 
 This project was developed as a collaborative effort by:
 * Engebret
