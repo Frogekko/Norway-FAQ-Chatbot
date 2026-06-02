@@ -97,8 +97,8 @@ After running, navigate to `http://127.0.0.1:5000` in your web browser.
 ## Contributors
 
 This project was developed as a collaborative effort by:
-* Engebret
-* Fredrik
-* Pedro
+* [Engebret Smidesang](https://www.linkedin.com/in/engebret-haugum-smidesang-8b2006370/)
+* [Fredrik Rogneslien](https://www.linkedin.com/in/fredrik-rogneslien-976067180/)
+* [Pedro Torrão](https://www.linkedin.com/in/pedro-torrao/)
 
 Inspired by a beginner-friendly PyTorch project and significantly enhanced to create Mímir.
