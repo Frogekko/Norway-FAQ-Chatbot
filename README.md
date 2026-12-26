@@ -1,6 +1,6 @@
 # Norway FAQ Chatbot ("Mímir")
 
-This repository contains "Mímir," a fully functional, a simple AI-powered chatbot designed to answer frequently asked questions about Norway. Named after the wise figure from Norse mythology, this chatbot provides instant information and can respond with generated audio.
+This repository contains "Mímir," a fully functional, simple AI-powered chatbot designed to answer frequently asked questions about Norway. Named after the wise figure from Norse mythology, this chatbot provides instant information and can respond with generated audio.
 
 The project was built from scratch using PyTorch and NLTK, demonstrating a complete pipeline from text processing and model training to a functional web interface with text-to-speech capabilities.
 
@@ -58,7 +58,7 @@ There are two ways to set up the project. The Conda method is recommended for pe
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/your-username/Norway-FAQ-Chatbot.git](https://github.com/your-username/Norway-FAQ-Chatbot.git)
+    git clone https://github.com/your_username/Norway-FAQ-Chatbot.git 
     cd Norway-FAQ-Chatbot
     ```
 2.  **Create the Conda environment:** This command uses the `environment.yml` file to create a perfect copy of the development environment.
